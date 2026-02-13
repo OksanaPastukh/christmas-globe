@@ -25,10 +25,10 @@ function setupShakeControls() {
 
   btn.addEventListener("click", async () => {
 
-    // звичайний shake
+    // regular shake
     shakeSnow();
 
-    // якщо motion не підтримується — вихід
+    // if motion is not supported — exit
     if (typeof DeviceMotionEvent === "undefined") return;
 
     // iOS permission
@@ -84,5 +84,6 @@ function animate() {
     
     renderer.render(scene, camera);
 }
+
 
 animate();
