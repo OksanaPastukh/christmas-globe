@@ -50,12 +50,12 @@ export function createSnow(parent) {
     return snow;
 }
 
-export function shakeSnow() {
+export function shakeSnow(strength = 0.15) {
     snowVelocities.forEach(v => {
         shakeVec.set(
-            (Math.random() - 0.5) * 0.15,
-            (Math.random() - 0.5) * 0.15,
-            (Math.random() - 0.5) * 0.15
+            (Math.random() - 0.5) * strength,
+            (Math.random() - 0.5) * strength,
+            (Math.random() - 0.5) * strength
         );
         v.add(shakeVec);
     });
